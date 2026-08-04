@@ -1,0 +1,94 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Inter", sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+.nav{
+    display: flex;
+    gap: 40px;
+    align-items: 20px 30px;
+}
+input{
+    background-color: rgba(252, 0, 74, 1);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 15px;
+    
+
+}
+input::placeholder{
+    color: white;
+
+}
+.links{
+    display: flex;
+    gap: 60px;
+}
+.links>a{
+    color: black;
+    font-size: 23px;
+}
+.banner{
+    
+    display: flex;
+    justify-content: center;
+    padding: 100px 30px;
+}
+.banner>img{
+    width: 100%;
+    border-radius: 30px;
+}
+main{
+    padding: 0px 30px;
+}
+.set{
+    font-size: 40px;
+    font-weight: 400;
+}
+.card{
+    width: 335px;
+    box-shadow: 5px 2px 10px 1px rgb(190, 185, 185);
+    padding: 20px;
+    border-radius: 20px;
+}
+.card>h3{
+    margin: 16px;
+}
+.card>p{
+    color: red;
+    margin: 16px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.sentr{
+    display: flex;
+    gap: 50px;
+   position: relative;
+   left: -13px;
+}
+
+.centr{
+   display: flex;
+    gap: 50px;
+   position: relative;
+   left: -13px;
+   margin-top: 50px;
+}
+.destr{
+   display: flex;
+   gap: 50px;
+   position: relative;
+   left: -13px;
+   margin-top: 50px;
+}
+
+
